@@ -9,7 +9,7 @@
 export const PACKAGE_NAME = "@dennismenken/buchhaltungsbutler-mcp";
 
 /** Die Paketversion aus package.json, wörtlich. */
-export const VERSION = "0.1.2";
+export const VERSION = "0.2.0";
 
 /** Name und Version in der Form, die der MCP-Server bei `initialize` meldet. */
 export const SERVER_INFO = {

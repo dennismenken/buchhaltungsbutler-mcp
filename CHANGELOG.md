@@ -8,6 +8,8 @@ gepflegt, und jede Veröffentlichung bekommt einen Eintrag.
 
 ## [Unveröffentlicht]
 
+## [0.2.0] - 2026-12-07
+
 ### Hinzugefügt
 
 - **`bb_invoices_create_draft` setzt ein Zahlungsziel (`due_days`).** Die Spezifikation führt das
